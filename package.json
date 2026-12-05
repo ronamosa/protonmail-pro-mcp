@@ -51,7 +51,7 @@
     "zod": "^3.25.0"
   },
   "devDependencies": {
-    "@mermaid-js/mermaid-cli": "^11.15.0",
+    "@mermaid-js/mermaid-cli": "^12.2.0",
     "@types/express": "^5.0.0",
     "@types/mailparser": "^3.4.6",
     "@types/node": "^22.10.2",
