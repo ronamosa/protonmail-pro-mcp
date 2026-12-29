@@ -1,5 +1,5 @@
 import nodemailer from "nodemailer";
-import type { Transporter } from "nodemailer";
+import type { SendMailOptions, Transporter } from "nodemailer";
 import type { Config } from "../config.js";
 import type { SendEmailOptions, SmtpService } from "../types.js";
 import { logger } from "../logger.js";
@@ -45,7 +45,7 @@ export function createSmtpService(config: Config): SmtpService {
         low: "low",
       };
 
-      const mailOptions: nodemailer.SendMailOptions = {
+      const mailOptions: SendMailOptions = {
         from: config.PROTONMAIL_USERNAME,
         to: options.to,
         cc: options.cc,

@@ -9,7 +9,7 @@
 [![MCP SDK](https://img.shields.io/badge/MCP_SDK-v1.29-blue)](https://modelcontextprotocol.io)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6)](https://www.typescriptlang.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933)](https://nodejs.org)
+[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933)](https://nodejs.org)
 
 Send, read, search, and organize emails from Claude Code, Claude Desktop, Cursor, or any MCP-compatible client.
 
@@ -49,7 +49,7 @@ Verify the install:
 which protonmail-pro-mcp
 ```
 
-> **Prerequisites** -- [Node.js](https://nodejs.org) >= 18 and [Proton Bridge](https://proton.me/mail/bridge) running locally.
+> **Prerequisites** -- [Node.js](https://nodejs.org) >= 20 and [Proton Bridge](https://proton.me/mail/bridge) running locally.
 
 ## Configuration
 

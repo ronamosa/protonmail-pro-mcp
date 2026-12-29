@@ -32,7 +32,7 @@ shaped belongs in the repo — `.env` stays untracked.
 
 ## Commands
 
-Node `>=18`. ProtonMail support depends on Proton Bridge running locally.
+Node `>=20`. ProtonMail support depends on Proton Bridge running locally.
 
 ```bash
 npm run build       # tsc -> dist/
